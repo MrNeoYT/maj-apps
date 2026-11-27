@@ -1,9 +1,9 @@
-# jarvis-updates
+# maj-apps
 
-Catalogue public des mises à jour des applis personnelles Jarvis (Hub, Appel, Messages).
+Catalogue public de mises à jour (APK + manifeste, pas de code source).
 
-Ce dépôt ne contient **pas** le code source. Les APK signés sont publiés comme assets des [releases GitHub](https://github.com/MrNeoYT/jarvis-updates/releases). Le Hub vérifie le SHA-256 et le certificat de signature avant d’installer.
+Les applications déjà installées vérifient le SHA-256 et le certificat de signature avant d’installer. L’ancienne adresse de dépôt reste redirigée par GitHub.
 
 Manifeste (toujours la dernière release) :
 
-https://github.com/MrNeoYT/jarvis-updates/releases/latest/download/manifest.json
+https://github.com/MrNeoYT/maj-apps/releases/latest/download/manifest.json
